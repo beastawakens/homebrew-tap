@@ -1,8 +1,8 @@
 class Warpdrive < Formula
   desc "Moves running coding agents to another machine when you close the lid"
   homepage "https://beastawakens.github.io/warpdrive/"
-  url "https://github.com/beastawakens/warpdrive/releases/download/v0.7.1/warpdrive-0.7.1.tar.gz"
-  sha256 "25de6d0b23b5d5ba46e1141b03706b57a0b89111a91617f60ad644070bdfafce"
+  url "https://github.com/beastawakens/warpdrive/releases/download/v0.8.0/warpdrive-0.8.0.tar.gz"
+  sha256 "9c938cc0dafa7b79f7e635aff341bd9679989e1a97d4a9184d1d094c60d1cd78"
   license :cannot_represent # PolyForm Shield 1.0.0 (LICENSE.md) has no SPDX identifier
 
   depends_on :macos
@@ -11,6 +11,7 @@ class Warpdrive < Formula
     # Build before bin.install: it moves the script, and app/build.sh reads VERSION from it.
     system "app/build.sh" # needs swiftc from the Xcode Command Line Tools
     prefix.install "build/WarpDrive.app"
+    (share/"warpdrive/herdr").install "herdr/warpdrive" # warpdrive herdr-mod install finds it from bin/../share
     bin.install "warpdrive"
   end
 
