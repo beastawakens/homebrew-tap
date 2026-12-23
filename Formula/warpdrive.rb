@@ -1,8 +1,8 @@
 class Warpdrive < Formula
   desc "Moves running coding agents to another machine when you close the lid"
   homepage "https://beastawakens.github.io/warpdrive/"
-  url "https://github.com/beastawakens/warpdrive/releases/download/v0.20.1/warpdrive-0.20.1.tar.gz"
-  sha256 "364e3130dde7b272aa1523799064679574264bfda14954cdd7910b97bb599765"
+  url "https://github.com/beastawakens/warpdrive/releases/download/v0.21.0/warpdrive-0.21.0.tar.gz"
+  sha256 "fc090b1d8ccab8afc4c8beaf2b5fcb4573d6ea081bc83363d61449e7e736c7a9"
   license :cannot_represent # PolyForm Shield 1.0.0 (LICENSE.md) has no SPDX identifier
 
   depends_on :macos
